@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Personal Vault</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="dashboard-box">
+      <h1>Welcome to Your Personal Vault</h1>
+
+      <form id="detailForm">
+        <input type="text" id="detailTitle" placeholder="Detail title (e.g. Gmail)" required />
+        <input type="text" id="detailUsername" placeholder="Username / Email" required />
+        <input type="password" id="detailPassword" placeholder="Saved password" required />
+        <textarea id="detailNote" placeholder="Extra notes"></textarea>
+        <button type="submit">Save Detail</button>
+      </form>
+
+      <h2>Saved Details</h2>
+      <div id="detailsList"></div>
+
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
